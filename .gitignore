@@ -1,0 +1,31 @@
+# Composer
+misa-import/lib/vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Logs & temp
+*.log
+*.tmp
+*.bak
+
+# Uploads (nếu lưu file tạm trên server)
+misa-import/uploads/*
+!misa-import/uploads/.gitkeep
+
+# Environment
+.env
+.env.local
+
+# Excel mẫu / dữ liệu nhạy cảm (tùy chọn)
+*.xlsx
+*.xls
+!**/samples/*.xlsx
