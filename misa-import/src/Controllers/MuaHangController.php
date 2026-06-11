@@ -83,6 +83,10 @@ class MuaHangController extends Controller
             return;
         }
 
+        // Đánh dấu hóa đơn mua hàng đã xuất
+        $model = new HoaDonMuaHangModel();
+        $model->markExportedByBatch($batchId);
+
         $exporter = new ExcelExporter();
         $fileContent = $exporter->exportMuaHangToString($rowsQuaKho, $rowsKhongQuaKho);
 
