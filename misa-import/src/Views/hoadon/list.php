@@ -21,7 +21,8 @@
 
     <div class="row mb-3">
         <div class="col-md-12">
-            <form class="d-flex" method="GET" action="<?= url('hoadon/list') ?>">
+            <form class="d-flex" method="GET" action="<?= \MisaImport\Core\Application::basePath() ?>/index.php">
+                <input type="hidden" name="route" value="hoadon/list">
                 <?php if ($batchId > 0): ?>
                     <input type="hidden" name="import_batch_id" value="<?= htmlspecialchars((string) $batchId) ?>">
                 <?php endif; ?>

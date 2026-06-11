@@ -21,12 +21,12 @@ class ImportBatchModel extends BaseModel
         return $stmt->fetch() ?: null;
     }
 
-    public function create(string $fileName, int $rowCount): int
+    public function create(string $fileName, int $rowCount, string $loai = 'ban_hang'): int
     {
         $stmt = $this->pdo->prepare(
-            "INSERT INTO import_batch (ten_file, thang, nam, so_dong_import, trang_thai) VALUES (?, ?, ?, ?, 'dang_xu_ly')"
+            "INSERT INTO import_batch (ten_file, thang, nam, so_dong_import, loai, trang_thai) VALUES (?, ?, ?, ?, ?, 'dang_xu_ly')"
         );
-        $stmt->execute([$fileName, date('m'), date('Y'), $rowCount]);
+        $stmt->execute([$fileName, date('m'), date('Y'), $rowCount, $loai]);
 
         return (int) $this->pdo->lastInsertId();
     }

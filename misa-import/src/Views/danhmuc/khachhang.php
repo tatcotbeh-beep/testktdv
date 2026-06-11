@@ -3,7 +3,8 @@
     <div class="row">
         <div class="col-md-12 d-flex justify-content-between align-items-center mb-3">
             <h2>Danh mục Khách Hàng</h2>
-            <form class="d-flex" method="GET" action="<?= url('danhmuc/khachhang') ?>">
+            <form class="d-flex" method="GET" action="<?= \MisaImport\Core\Application::basePath() ?>/index.php">
+                <input type="hidden" name="route" value="danhmuc/khachhang">
                 <input class="form-control me-2" type="search" name="search" placeholder="Mã, Tên hoặc MST..." value="<?= htmlspecialchars($search) ?>">
                 <button class="btn btn-outline-success" type="submit">Tìm</button>
             </form>

@@ -15,7 +15,7 @@ class DanhMucController extends Controller
         $action = $_GET['action'] ?? '';
         $error = '';
         $success = $_GET['success'] ?? '';
-        $search = $_GET['search'] ?? '';
+        $search = trim($_GET['search'] ?? '');
         $editItem = null;
 
         if ($_SERVER['REQUEST_METHOD'] === 'POST' && ($action === 'add' || $action === 'edit')) {
@@ -64,7 +64,7 @@ class DanhMucController extends Controller
         $action = $_GET['action'] ?? '';
         $error = '';
         $success = $_GET['success'] ?? '';
-        $search = $_GET['search'] ?? '';
+        $search = trim($_GET['search'] ?? '');
         $editItem = null;
 
         if ($_SERVER['REQUEST_METHOD'] === 'POST' && ($action === 'add' || $action === 'edit')) {

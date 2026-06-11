@@ -1,8 +1,0 @@
--- Schema đã chuyển sang nguồn duy nhất:
--- misa-import/database/schema.sql
---
--- Cài mới:
---   mysql -u root -p < misa-import/database/schema.sql
---
--- Nâng cấp DB cũ:
---   cd misa-import && php database/migrate.php

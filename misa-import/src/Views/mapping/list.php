@@ -10,7 +10,8 @@
 
     <div class="row mb-3">
         <div class="col-md-6">
-            <form class="d-flex" method="GET" action="<?= url('mapping/list') ?>">
+            <form class="d-flex" method="GET" action="<?= \MisaImport\Core\Application::basePath() ?>/index.php">
+                <input type="hidden" name="route" value="mapping/list">
                 <input class="form-control me-2" type="search" name="search" placeholder="Tên hàng Vsign hoặc mã MISA..." value="<?= htmlspecialchars($search) ?>">
                 <button class="btn btn-outline-success" type="submit">Tìm</button>
             </form>
